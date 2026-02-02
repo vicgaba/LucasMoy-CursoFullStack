@@ -5,7 +5,7 @@ $(document).ready(function() {
 });
 
 async function cargarUsuarios() {
-  const request = await fetch('getUsers', {
+  const request = await fetch('api/getUsers', {
     method: 'GET',
     headers: {
       'Accept': 'application/json',
