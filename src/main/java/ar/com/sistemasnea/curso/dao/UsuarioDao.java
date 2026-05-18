@@ -9,5 +9,8 @@ public interface UsuarioDao {
     List<Usuario> getUsers();
     Usuario getUser(Long id);
     Usuario edit(Long id);
-    Usuario delete(Long id);
+    void delete(Long id);
+    void add(Usuario usuario);
+
+    boolean verificarEmailPassword(Usuario usuario);
 }
