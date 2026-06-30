@@ -9,7 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("api")
-public class UsuarioController implements UsuarioDao {
+public class UsuarioController {
 
     @Autowired
     private UsuarioDao usuarioDao;
